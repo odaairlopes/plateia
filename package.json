@@ -36,15 +36,15 @@
   "devDependencies": {
     "@plateia/contracts": "*",
     "@plateia/platform": "*",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
-    "concurrently": "^10.0.7",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "concurrently": "^10.1.0",
     "esbuild": "^0.28.2",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2007",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
